@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FutureAI Initiative | dre bow</title>
+<style>
+body {
+margin: 0;
+font-family: 'Segoe UI', sans-serif;
+background: #0f172a;
+color: #e2e8f0;
+scroll-behavior: smooth;
+}
+header {
+background: linear-gradient(135deg, #1e3a8a, #0ea5e9);
+padding: 60px 20px;
+text-align: center;
+}
+header h1 { font-size: 3rem; margin: 0; }
+nav {
+display: flex;
+justify-content: center;
+gap: 10px;
+background: #020617;
+padding: 15px;
+position: sticky;
+top: 0;
+z-index: 1000;
+}
+nav a {
+text-decoration: none;
+color: white;
+padding: 10px 15px;
+border-radius: 8px;
+background: #1e293b;
+transition: 0.3s;
+}
+nav a:hover { background: #0ea5e9; }
+section {
+max-width: 1000px;
+margin: 40px auto;
+padding: 30px;
+background: #020617;
+border-radius: 12px;
+box-shadow: 0 0 20px rgba(0,0,0,0.6);
+opacity: 0;
+transform: translateY(30px);
+transition: all 0.6s ease;
+}
+section.show {
+opacity: 1;
+transform: translateY(0);
+}
+h2 { color: #38bdf8; }
+.btn {
+display: inline-block;
+margin-top: 15px;
+padding: 10px 20px;
+background: #0ea5e9;
+border-radius: 8px;
+text-decoration: none;
+color: white;
+}
+.timeline {
+display: grid;
+gap: 15px;
+}
+.card {
+background: #1e293b;
+padding: 15px;
+border-radius: 10px;
+}
+form input, form textarea {
+width: 100%;
+margin-top: 10px;
+padding: 10px;
+border-radius: 6px;
+border: none;
+}
+footer {
+text-align: center;
+padding: 20px;
+background: #020617;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>FutureAI Initiative</h1>
+<p>President: dre bow | The Future of AI (2025–2075)</p>
+</header>
+
+<nav>
+<a href="#intro">Intro</a>
+<a href="#motivation">Motivation</a>
+<a href="#methods">Approach</a>
+<a href="#timeline">AI Timeline</a>
+<a href="#results">Outcomes</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section id="intro">
+<h2>Introduction</h2>
+<p>This project explores how Artificial Intelligence will shape society over the next 50 years. As president of FutureAI Initiative, I focus on innovation, responsibility, and community impact.</p>
+</section>
+
+<section id="motivation">
+<h2>Motivation / Significance</h2>
+<ul>
+<li>Passion for AI and future tech</li>
+<li>Helping communities through innovation</li>
+<li>Preparing for a computer science career</li>
+</ul>
+</section>
+
+<section id="methods">
+<h2>Method / Approach</h2>
+<p>I researched current AI systems, studied trends, and built projections for future development using logical patterns and innovation cycles.</p>
+</section>
+
+<section id="timeline">
+<h2>AI Timeline (Next 50 Years)</h2>
+<div class="timeline">
+<div class="card"><strong>2025:</strong> AI assistants everywhere</div>
+<div class="card"><strong>2035:</strong> Fully autonomous cities</div>
+<div class="card"><strong>2050:</strong> AI doctors & personalized medicine</div>
+<div class="card"><strong>2075:</strong> Human + AI integration</div>
+</div>
+</section>
+
+<section id="results">
+<h2>Results / Outcomes</h2>
+<p>AI will transform jobs, healthcare, education, and infrastructure. This project helped me understand its impact and ethical responsibility.</p>
+</section>
+
+<section id="contact">
+<h2>Thanks & Questions</h2>
+<form>
+<input type="text" placeholder="Your Name">
+<input type="email" placeholder="Your Email">
+<textarea placeholder="Your Question"></textarea>
+<button class="btn">Submit</button>
+</form>
+</section>
+
+<footer>
+<p>Community Partner: Future Technology Awareness Initiative</p>
+</footer>
+
+<script>
+const sections = document.querySelectorAll("section");
+window.addEventListener("scroll", () => {
+sections.forEach(sec => {
+const top = sec.getBoundingClientRect().top;
+if(top < window.innerHeight - 100) {
+sec.classList.add("show");
+}
+});
+});
+</script>
+
+</body>
+</html>
